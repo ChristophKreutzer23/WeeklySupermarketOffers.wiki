@@ -8,7 +8,7 @@ The scrapers get the important information from the different websites (supermar
   - Description
   - Size or quantatiy (if available)
   - Category (if available)
-  - Image (check if too big)
+  - Image URL (if available)
   - Additional Info?
 
 **TODO**: This list will be extended as new requirements arise.
